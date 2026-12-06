@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d4f3b"/><stop offset="1" stop-color="#241a14"/></linearGradient>
+<pattern id="z" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0L60 30L30 60L0 30Z" fill="none" stroke="#d4b57a" stroke-opacity=".12"/></pattern></defs>
+<rect width="800" height="600" fill="url(#g)"/><rect width="800" height="600" fill="url(#z)"/>
+<circle cx="560" cy="170" r="70" fill="#d4b57a" fill-opacity=".35"/>
+<path d="M250 600V300a150 150 0 0 1 300 0V600Z" fill="#241a14" fill-opacity=".55" stroke="#d4b57a" stroke-opacity=".6" stroke-width="3"/>
+<path d="M300 600V310a100 100 0 0 1 200 0V600Z" fill="none" stroke="#d4b57a" stroke-opacity=".4" stroke-width="2"/>
+<text x="400" y="560" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#d4b57a" fill-opacity=".9">Suite Royale</text></svg>
